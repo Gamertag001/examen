@@ -9,11 +9,6 @@ body {
 }
 
 
-h1 {	
-    color: #6c6cfc;
-}
-
-
 body > div:nth-child(1) { 
     display: flex;                
     justify-content: space-between; 
@@ -103,6 +98,7 @@ body > div:nth-child(5) a {
     margin-left: 15px;
     text-decoration: solid;
 }
+
 
 
 
